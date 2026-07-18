@@ -44,7 +44,7 @@ app.use('/api/chat', chatRoutes);
 
 async function start() {
   try {
-    const mongoUri = process.env.MONGO_URI;
+    const mongoUri = process.env.MONGODB_URI;
     if (mongoUri) {
       await mongoose.connect(mongoUri);
       console.log('Connected to MongoDB');
